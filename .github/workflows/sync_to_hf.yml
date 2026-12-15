@@ -1,0 +1,37 @@
+name: Sync to Hugging Face Space
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  sync-to-hub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+
+      - name: Push clean static bundle to Hugging Face Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN secret is not configured yet. Skipping Hugging Face sync."
+            exit 0
+          fi
+          rm -rf /tmp/hf_bundle
+          mkdir -p /tmp/hf_bundle
+          cp index.html app.py README.md requirements.txt /tmp/hf_bundle/
+          cp -r core /tmp/hf_bundle/
+          cd /tmp/hf_bundle
+          git init -b main
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Sync ControlLab Studio to Hugging Face Static Space"
+          git push --force https://aaayuob:${HF_TOKEN}@huggingface.co/spaces/aaayuob/ControlLab main:main
