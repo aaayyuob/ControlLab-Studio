@@ -1,13 +1,3 @@
----
-title: ControlLab Studio
-emoji: 🎛️
-colorFrom: blue
-colorTo: indigo
-sdk: static
-app_file: index.html
-pinned: false
----
-
 <div align="center">
 
 # 🎛️ ControlLab Studio
@@ -18,6 +8,7 @@ pinned: false
 [![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-Primary-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://controllab-studio.streamlit.app/)
 [![Hugging Face Static](https://img.shields.io/badge/HF_Static_(stlite)-Serverless_Mirror-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://aaayuob-controllab.static.hf.space/)
 [![Tests](https://img.shields.io/badge/Pytest-38%2F38_Passing-16A34A?style=for-the-badge&logo=pytest&logoColor=white)](#running-the-test-suite)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 [![Languages](https://img.shields.io/badge/UI_Languages-English_%7C_Türkçe-6366F1?style=for-the-badge)](#bilingual-interface-english--türkçe)
 
 </div>
@@ -36,7 +27,7 @@ ControlLab Studio is deployed on **two independent free platforms** connected be
 
 > **Tip:** You can test either backend manually through the unified link by appending `?server=streamlit` or `?server=hf`.
 
-![ControlLab Studio Main Overview](docs/screenshots/01_overview.png)
+![ControlLab Studio Live Walkthrough](docs/screenshots/demo.gif)
 
 ---
 
@@ -299,3 +290,9 @@ This repository runs simultaneously on **two free hosting platforms** with zero 
 For questions, feedback, bug reports, or academic collaboration:
 - **Email:** [ayuob@euploading.com](mailto:ayuob@euploading.com)
 - **GitHub:** [github.com/aaayyuob/ControlLab-Studio](https://github.com/aaayyuob/ControlLab-Studio)
+
+---
+
+## 📄 License
+
+This project is open source and licensed under the **[MIT License](LICENSE)** — free for students, educators, researchers, and engineers to use, modify, and share.

@@ -26,8 +26,21 @@ jobs:
           fi
           rm -rf /tmp/hf_bundle
           mkdir -p /tmp/hf_bundle
-          cp index.html app.py README.md requirements.txt /tmp/hf_bundle/
+          cp index.html app.py requirements.txt /tmp/hf_bundle/
           cp -r core /tmp/hf_bundle/
+          cat << 'EOF' > /tmp/hf_bundle/README.md
+          ---
+          title: ControlLab Studio
+          emoji: 🎛️
+          colorFrom: blue
+          colorTo: indigo
+          sdk: static
+          app_file: index.html
+          pinned: false
+          ---
+
+          EOF
+          cat README.md >> /tmp/hf_bundle/README.md
           cd /tmp/hf_bundle
           git init -b main
           git config user.name "github-actions[bot]"
