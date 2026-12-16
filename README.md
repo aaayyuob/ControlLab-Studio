@@ -227,12 +227,13 @@ ControlLab-Studio/
 │   ├── test_verification.py            # Analytical textbook & nonlinear anti-windup verification tests
 │   └── test_edge_cases.py              # Regression tests (biproper loops, ZN, Nise Ch. 9, RC circuits, Mr/wr, Bode/Nichols/Sine)
 ├── docs/
-│   └── screenshots/                    # README showcase screenshots
+│   └── screenshots/                    # Animated walkthrough demo.gif & live showcase screenshots
 ├── index.html                          # Serverless WebAssembly entrypoint (@stlite/browser) for HF Static / GitHub Pages
 ├── cloudflare-worker/
 │   └── worker.js                       # Free Cloudflare Worker smart failover gateway (Streamlit Cloud → HF Static)
 ├── .github/workflows/
-│   └── sync_to_hf.yml                  # Automatic GitHub → Hugging Face Static Space CI sync
+│   └── sync_to_hf.yml                  # Automatic GitHub → Hugging Face Static Space CI sync (auto-injects HF header)
+├── LICENSE                             # MIT License
 ├── pytest.ini                          # Pytest root configuration
 └── requirements.txt                    # Python dependencies
 ```
